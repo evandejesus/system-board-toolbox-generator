@@ -1,5 +1,7 @@
 boardlib/
 out-kilter/
+**/*.bin
+**/*.pkl
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
