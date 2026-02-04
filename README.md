@@ -1,6 +1,9 @@
 # system-board-toolbox-generator
 system board llm practice
 
+# Prerequisites
+you need the `kilter.db` sqlite file from https://github.com/lemeryfertitta/BoardLib locally in `boardlib/kilter.db`
+
 # Development
 ```
 python3 -m venv venv
